@@ -5,7 +5,7 @@ public class montecarlo_hilos {
     public static void main(String[] args) throws InterruptedException {
         // Número total de puntos generado aleatoriamente
         long numPoints = ThreadLocalRandom.current().nextLong(1_000_000, 5_000_001);
-        int numThreads = Runtime.getRuntime().availableProcessors(); // núcleos disponibles
+        int numThreads = 4; // núcleos disponibles
 
         System.out.println("Simulacion con " + numPoints + " puntos (PARALELO con " + numThreads + " hilos).");
 
